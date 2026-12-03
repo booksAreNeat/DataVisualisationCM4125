@@ -1,0 +1,69 @@
+
+/* importing font */
+@import url('https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&display=swap');
+
+/* app */
+.stApp {
+    background-color: #F6F1FF;
+    font-family: 'Kalam', cursive;
+}
+
+/* main container */
+.block-container {
+    max-width: 1200px;
+    padding-top: 2rem;
+}
+
+/* text */
+html, body, p, span, div, label, li, a {
+    font-family: 'Kalam', cursive !important;
+    color: #2E1A47;
+}
+
+/* headings */
+h1 {
+    font-family: 'Kalam', cursive !important;
+    color: #4A2C6D !important;
+    text-align: center;
+    font-size: 3.8rem !important;
+    font-weight: 700 !important;
+}
+
+h2 {
+    font-family: 'Kalam', cursive !important;
+    color: #4A2C6D !important;
+    border-bottom: 2px solid #DDD2F5;
+    padding-bottom: 8px;
+}
+
+h3 {
+    font-family: 'Kalam', cursive !important;
+    color: #6D4C8A !important;
+}
+
+/* KPI */
+[data-testid="stMetric"] {
+    background-color: white;
+    border-radius: 16px;
+    padding: 18px;
+    border: 1px solid #DDD2F5;
+    box-shadow:
+        0px 4px 12px rgba(0,0,0,0.06);
+}
+
+[data-testid="stMetricLabel"] {
+    font-family: 'Kalam', cursive !important;
+    color: #6D4C8A;
+    font-size: 1rem;
+}
+
+[data-testid="stMetricValue"] {
+    font-family: 'Kalam', cursive !important;
+    color: #4A2C6D;
+    font-size: 2rem;
+}
+
+/* hide streamlit */
+#MainMenu {visibility: hidden;}
+footer {visibility: hidden;}
+header {visibility: hidden;}
