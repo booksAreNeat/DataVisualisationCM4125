@@ -14,3 +14,5 @@ To run dashboard :
         pip install wordcloud
         pip install openpyxl
 3. Run the dashboard using 'python -m streamlit run app.py' in the terminal
+
+If unable to run for any reason a scrolling screenshot of the dashboard has been provided as well in the ZIP submission.
